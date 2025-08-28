@@ -1,0 +1,8 @@
+transformers
+diffusers>=0.25.0
+Pillow
+gradio
+streamlit
+accelerate
+pypdf
+peft
