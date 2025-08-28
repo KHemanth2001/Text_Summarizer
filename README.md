@@ -23,10 +23,10 @@ This project is a **Text Summarization Web App** built using 🤗 Hugging Face T
 
 ```bash
 .
-├── src/text_summary.py             # Main application script
+├── src/text_summary.py # Main application script
 ├── README.md           # Project documentation
 ├── requirements.txt    # Dependency list
-
+```
 
 🛠️ Installation
 1. Clone the repository
@@ -53,4 +53,4 @@ Once dependencies are installed, run:
 python src/text_summary.py
 ```
 
-Gradio will launch the web app in your browser at: http://localhost:7860(Check terminal)
+Gradio will launch the web app in your browser at: http://localhost:7860 (Check terminal for website url)
